@@ -18,6 +18,11 @@ const routes: Routes = [
             import('./pages/users/users.module').then((m) => m.UsersModule),
     },
     {
+        path: 'team',
+        loadChildren: () =>
+            import('./pages/team/team.module').then((m) => m.TeamModule),
+    },
+    {
         path: 'auth',
         loadChildren: () =>
             import('./auth/auth.module').then((m) => m.AuthModule),
