@@ -10,10 +10,26 @@ export const appMenuItems = [
         code:'divider'
     },
     {
+        code: 'team',
+        link: ['team'],
+        label: 'Zaposleni',
+        icon: 'groups',
+        children: [
+            {
+                code: 'list',
+                link: ['/', 'team', 'list'],
+                label: 'Lista zaposlenih',
+            }
+        ],
+    },
+    {
+        code:'divider'
+    },
+    {
         code: 'users',
         link: ['users'],
         label: 'Korisnici',
-        icon: 'manage_accounts',
+        icon: 'person',
         children: [
             {
                 code: 'list',
